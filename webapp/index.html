@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172331">
+  <title>Telegeram</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo" aria-label="Telegram">
+        <svg viewBox="0 0 24 24" role="img" aria-hidden="true">
+          <path d="M23.5 3.5L20.1 20.2c-.3 1.2-1 1.5-2 .9l-5.5-4.1-2.7 2.6c-.3.3-.6.6-1.2.6l.4-5.6 10.2-9.2c.4-.4-.1-.6-.6-.2L6.1 13.1.7 11.4c-1.2-.4-1.2-1.2.3-1.8L21.9 1.7c1-.4 1.9.2 1.6 1.8z"/>
+        </svg>
+      </div>
+      <div>
+        <h1>Telegeram</h1>
+        <small>ارتباط، مدیریت و تجربه‌ای تازه</small>
+      </div>
+    </div>
+    <button class="avatar" id="profileButton" aria-label="پروفایل">M</button>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <span class="eyebrow">فضای اختصاصی شما</span>
+      <h2 id="welcomeTitle">خوش آمدید 👋</h2>
+      <p>به محیط اختصاصی Telegeram خوش آمدید.</p>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <h3>دسترسی سریع</h3>
+        <span>نسخه اولیه</span>
+      </div>
+
+      <div class="tiles">
+        <button class="tile" data-page="chats">
+          <span class="tile-icon">💬</span>
+          <strong>گفت‌وگوها</strong>
+          <small>محیط پیام‌ها</small>
+        </button>
+        <button class="tile" data-page="contacts">
+          <span class="tile-icon">👥</span>
+          <strong>مخاطبین</strong>
+          <small>مدیریت مخاطبین</small>
+        </button>
+        <button class="tile" data-page="profile">
+          <span class="tile-icon">👤</span>
+          <strong>پروفایل</strong>
+          <small>اطلاعات حساب</small>
+        </button>
+        <button class="tile" data-page="settings">
+          <span class="tile-icon">⚙️</span>
+          <strong>تنظیمات</strong>
+          <small>شخصی‌سازی برنامه</small>
+        </button>
+      </div>
+    </section>
+
+    <section class="notice" id="contentPanel">
+      <strong>🚀 Telegeram در حال توسعه است</strong>
+      <p>این نسخه، پوسته اولیه رابط کاربری است. امکانات هر بخش پس از اتصال امن به ربات و پایگاه داده فعال می‌شوند.</p>
+    </section>
+  </main>
+
+  <nav class="bottom-nav">
+    <button class="nav-item active" data-page="home">⌂<span>خانه</span></button>
+    <button class="nav-item" data-page="chats">▤<span>گفت‌وگوها</span></button>
+    <button class="nav-item" data-page="contacts">♙<span>مخاطبین</span></button>
+    <button class="nav-item" data-page="settings">⚙<span>تنظیمات</span></button>
+  </nav>
+
+  <script src="app.js"></script>
+</body>
+</html>

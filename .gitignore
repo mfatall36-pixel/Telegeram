@@ -1,0 +1,18 @@
+.env
+node_modules/
+logs/
+data/*.db
+
+# Private configuration
+.env
+.env.*
+!.env.example
+
+# Private databases
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+data/*.sqlite-*
+
+# Local backup files
+*.backup.*
